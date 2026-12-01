@@ -23,5 +23,36 @@
 - pip
 - Доступ в интернет при первом запуске (для скачивания датасетов и весов моделей).
 
-.\venv\Scripts\streamlit.exe run app.py
+## Как запустить
+
+1. Клонируйте репозиторий и перейдите в папку проекта:
+
+git clone https://github.com/spectah23/CourseProj.git
+cd CourseProj
+
+2. Создайте и активируйте виртуальное окружение:
+
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+
+(Для Linux / macOS: source venv/bin/activate)
+
+3. Установите зависимости:
+
+pip install -r requirements.txt
+
+4. Загрузите датасет и обучите модель:
+
+python download_real_dataset.py
+python train.py
+
+5. Запустите веб-интерфейс:
+
+streamlit run app.py
+
+После запуска приложение откроется в браузере по адресу http://localhost:8501.
+
+Для проверки персонализированного поиска в консоли:
+
+python test_search.py
 
