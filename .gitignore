@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/
+.env
+.hf_cache/
+models/
+*.pkl
+data/*.csv
+data/*.npy
